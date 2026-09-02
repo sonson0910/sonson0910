@@ -1,87 +1,45 @@
-<!-- GitHub Profile README -->
-<!-- Banner -->
-<img src="https://github.com/sonson0910/sonson0910/blob/main/banner.png" alt="AI Blockchain Banner" width="100%" />
-
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=35&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=900&lines=AI+%7C+Blockchain+%7C+Quantum;Hackathon+Champion;Open-Source+Contributor;Decentralized+Future+Builder" alt="Typing SVG" />
-</h1>
-
----
-
-## 🚀 About Me  
-
-🌌 I'm **Sơn** — a technologist blending **Artificial Intelligence**, **Blockchain**, and **Quantum-inspired computing**.  
-With **4+ years in AI** and **3+ years in Blockchain**, I thrive on turning **complex ideas** into **cutting-edge solutions**.  
-
-💡 My expertise spans:  
-- 🧠 **Machine Learning / Deep Learning**  
-- ⛓ **Cardano, Solana, Aptos Smart Contracts**  
-- 🔮 **Quantum-inspired Optimization & Algorithms**  
-
-I believe in **open-source collaboration**, **decentralization**, and building the **future of intelligent systems**.
-
----
-
-## 🏆 Achievements  
-
-- 🥇 **Winner – Vietnam Cardano Hackathon Main Track**  
-- 🥇 **Winner – Hackathon Hack 13 Student Track (Solana)**  
-- 🏅 **Top 5 – Aptos Vietnam Hackathon Student Track** *(GM Việt Nam)*  
-
----
-
-## 🛠 Tech Stack  
+<p align="center">
+  <img src="./banner-v2.png" alt="Nguyen Hong Son — AI Systems and Decentralized Infrastructure" width="100%" />
+</p>
 
 <p align="center">
-  <img height="45" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />
-  <img height="45" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" />
-  <img height="45" src="https://cdn.simpleicons.org/haskell/5D4F85" alt="Haskell" />
-  <img height="45" src="https://cdn.simpleicons.org/rust/000000" alt="Rust" />
-  <img height="45" src="https://cdn.simpleicons.org/cardano/3CC8C6" alt="Cardano" />
-  <img height="45" src="https://cdn.simpleicons.org/solana/00FFA3" alt="Solana" />
+  <strong>Engineer · Researcher · Open-source builder</strong><br />
+  I turn ambitious ideas in AI and decentralized systems into products people can actually use.
 </p>
-
----
-
-## 📊 GitHub Analytics  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sonson0910&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonson0910&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <a href="mailto:sonlearn155@gmail.com">Email</a> ·
+  <a href="https://x.com/sonsonux">X / Twitter</a> ·
+  <a href="https://github.com/sonson0910?tab=repositories">Projects</a>
+</p>
+
+## What I'm building
+
+My work sits at the intersection of **applied AI**, **learning technology**, and **decentralized infrastructure**. I care about systems that are useful, resilient, and open enough for others to build on.
+
+- **[SonFlash](https://github.com/sonson0910/flash-card)** — an offline-first English–Vietnamese learning workspace with AI-assisted card creation and evidence-based spaced repetition.
+- **[ModernTensor](https://github.com/sonson0910/moderntensor)** — a Rust Layer 1 for decentralized machine intelligence, model validation, and incentive distribution.
+- **[IELTS Hunter](https://github.com/sonson0910/IELTS_HUNTER)** — an AI-powered IELTS practice platform covering all four skills with automated Writing and Speaking feedback.
+
+## Highlights
+
+- 🥇 Winner — Vietnam Cardano Hackathon, Main Track
+- 🥇 Winner — Hackathon Hack 13 (Solana), Student Track
+- 🏅 Top 5 — Aptos Vietnam Hackathon, Student Track
+
+## Tools I reach for
+
+<p>
+  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" title="TypeScript" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/CE412B" alt="Rust" title="Rust" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" title="React" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" title="PyTorch" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" title="Docker" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" title="PostgreSQL" height="34" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" title="Linux" height="34" />
 </p>
 
 ---
 
-## 🏅 GitHub Trophies  
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sonson0910&theme=algolia&no-frame=true&margin-w=15&row=1&column=6" alt="trophies"/>
-</p>
-
----
-
-## 🔥 Streak Stats  
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sonson0910&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## 🌐 Connect with Me  
-
-<p align="left">
-  <a href="[https://x.com/sonsonux]" target="_blank">
-    <img src="https://cdn.simpleicons.org/x/000000" height="30" alt="Twitter"/>
-  </a>
-  <a href="mailto:sonlearn155@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" height="30" alt="Email"/>
-  </a>
-</p>
-
----
-
-## 🌀 Fun Fact  
-
-> "The future belongs to those who merge intelligence, decentralization, and quantum possibilities."
-
+<p align="center"><em>For me, learning is for freedom, not for success.</em></p>
