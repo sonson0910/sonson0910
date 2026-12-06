@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-v2.png" alt="Nguyen Hong Son — AI Systems and Decentralized Infrastructure" width="100%" />
+  <img src="./banner-v2.png" alt="Nguyen Hong Son: AI Systems and Decentralized Infrastructure" width="100%" />
 </p>
 
 <p align="center">
@@ -28,15 +28,15 @@ My work sits at the intersection of **applied AI**, **learning technology**, and
 
 Small open-source pieces I use every day when working with coding agents:
 
-- **[code-recipes](https://github.com/sonson0910/code-recipes)** — a Claude Code plugin that saves scripts that worked as parameterized, dry-runnable, tested recipes.
-- **[codex-harness](https://github.com/sonson0910/codex-harness)** — portable evidence validation and risk-based workflows for Codex-assisted engineering.
-- **[jev-router](https://github.com/sonson0910/jev-router)** — a fail-open workflow routing plugin for Codex.
+- **[code-recipes](https://github.com/sonson0910/code-recipes)**: A Claude Code plugin that saves scripts that worked as parameterized, dry-runnable, tested recipes.
+- **[codex-harness](https://github.com/sonson0910/codex-harness)**: Portable evidence validation and risk-based workflows for Codex-assisted engineering.
+- **[jev-router](https://github.com/sonson0910/jev-router)**: A fail-open workflow routing plugin for Codex.
 
 ## Highlights
 
-- 🥇 Winner — Vietnam Cardano Hackathon, Main Track
-- 🥇 Winner — Hackathon Hack 13 (Solana), Student Track
-- 🏅 Top 5 — Aptos Vietnam Hackathon, Student Track
+- 🥇 Winner, Vietnam Cardano Hackathon, Main Track
+- 🥇 Winner, Hackathon Hack 13 (Solana), Student Track
+- 🏅 Top 5, Aptos Vietnam Hackathon, Student Track
 
 ## Tools I reach for
 
